@@ -1,0 +1,15 @@
+services:
+  android-build:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    working_dir: /workspace
+    user: "${UID:-1000}:${GID:-1000}"
+    environment:
+      GRADLE_USER_HOME: /tmp/gradle-cache
+    volumes:
+      - .:/workspace
+      - gradle-cache:/tmp/gradle-cache
+
+volumes:
+  gradle-cache:
