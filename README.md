@@ -35,7 +35,7 @@ O APK de depuração será criado em:
 app/build/outputs/apk/debug/app-debug.apk
 ```
 
-As próximas compilações reaproveitam o cache Gradle guardado em um volume Docker.
+O container de compilação é descartado ao final do comando; o cache de dependências Gradle é temporário.
 
 ## Instalar no Android
 
@@ -65,9 +65,10 @@ Toque no ícone de relógio no cabeçalho do app para ativar o lembrete, escolhe
 ## Configuração Android
 
 - Namespace e application ID: `org.hablarcondios.meditacaodiaria`
+- Ícone adaptativo: livro aberto e cruz, em verde, marfim e dourado.
 - `minSdk`: 23 (Android 6.0)
 - `targetSdk` e `compileSdk`: 35
-- Versão do app: 1.0.0
+- Versão do app: 1.0.1 (versionCode 2)
 
 ## Conteúdo e atribuição
 

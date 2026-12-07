@@ -9,7 +9,3 @@ services:
       GRADLE_USER_HOME: /tmp/gradle-cache
     volumes:
       - .:/workspace
-      - gradle-cache:/tmp/gradle-cache
-
-volumes:
-  gradle-cache:
